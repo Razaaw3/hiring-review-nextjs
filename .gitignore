@@ -1,0 +1,16 @@
+# Resumes are real people's personal data: never commit them or anything derived from them
+data/
+*.pdf
+*.docx
+*.xlsx
+*.sqlite*
+evals/gold*.json
+
+.env
+node_modules/
+.next/
+next-env.d.ts
+*.tsbuildinfo
+test-results/
+playwright-report/
+.DS_Store
