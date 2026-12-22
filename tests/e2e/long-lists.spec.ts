@@ -47,7 +47,7 @@ for (const path of ["/ranking", "/resumes"]) {
     await expect(next).toBeDisabled();
     await rows.first().getByRole("link").click();
     await page.waitForURL("**/candidate/*");
-  await page.locator(".total-figure").waitFor();
+    await page.locator(".total-figure").waitFor();
     await page.goBack();
     await page.getByText("101–120 of 120").waitFor(); // back where the reviewer was
     await page.getByRole("searchbox").pressSequentially("personc leeb", { delay: 20 });
